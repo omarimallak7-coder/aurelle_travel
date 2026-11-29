@@ -901,3 +901,30 @@ footer p {
         font-size: 28px;
     }
 }
+/* Contact Form Buttons */
+
+.contact-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-buttons button {
+    flex: 1;
+}
+
+.contact-buttons button[type="reset"] {
+    background-color: transparent;
+    color: #C6A66B;
+    border: 1px solid #C6A66B;
+}
+
+.contact-buttons button[type="reset"]:hover {
+    background-color: #C6A66B;
+    color: #101820;
+}
+
+@media (max-width: 600px) {
+    .contact-buttons {
+        flex-direction: column;
+    }
+}
