@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelle Travel | Luxury Travel Agency</title>
+ <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+   <header>
+<h1>AURELLE</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="guides.html">Travel Guides</a>
+            <a href="planner.html">Trip Planner</a>
+            <a href="stories.html">Travel Stories</a>
+        </nav>
+
+    </header>
+<section class="page-intro">
+    <p>YOUR JOURNEY, YOUR WAY</p>
+    <h2>Plan Your Trip</h2>
+    <p>Every extraordinary journey begins with a vision. Design yours today.</p>
+</section>
+<section class="trip-planner">
+
+    <h2>Create Your Dream Journey</h2>
+    <p>Customize your travel preferences below.</p>
+
+    <form class="planner-form">
+
+        <label for="destination">Choose Your Destination</label>
+        <select id="destination" name="destination" required>
+            <option value="">Select a destination</option>
+            <option>New York City</option>
+            <option>Italy</option>
+            <option>London</option>
+            <option>Switzerland</option>
+            <option>Paris</option>
+            <option>Maldives</option>
+        </select>
+
+        <div class="date-fields">
+            <div>
+                <label for="departure">Departure Date</label>
+                <input type="date" id="departure" name="departure">
+            </div>
+
+            <div>
+                <label for="return">Return Date</label>
+                <input type="date" id="return" name="return">
+            </div>
+        </div>
+
+        <label for="travelers">Number of Travelers</label>
+        <input type="number" id="travelers" name="travelers" min="1" max="20" value="1">
+
+        <label for="budget">Preferred Budget</label>
+        <select id="budget" name="budget">
+            <option value="">Select your budget</option>
+            <option>$1,000 - $3,000</option>
+            <option>$3,000 - $5,000</option>
+            <option>$5,000 - $10,000</option>
+            <option>$10,000+</option>
+        </select>
+
+        <fieldset class="travel-preferences">
+            <legend>Preferred Experiences</legend>
+
+            <label><input type="checkbox" name="experience" value="resorts"> Luxury Resorts</label>
+            <label><input type="checkbox" name="experience" value="culture"> Cultural Experiences</label>
+            <label><input type="checkbox" name="experience" value="adventure"> Adventure and Nature</label>
+            <label><input type="checkbox" name="experience" value="dining"> Fine Dining</label>
+            <label><input type="checkbox" name="experience" value="shopping"> Shopping and Entertainment</label>
+            <label><input type="checkbox" name="experience" value="relaxation"> Relaxation and Wellness</label>
+        </fieldset>
+
+        <label for="requests">Additional Preferences</label>
+        <textarea id="requests" name="requests" rows="5" placeholder="Tell us about your dream journey..."></textarea>
+
+        <div class="planner-buttons">
+            <a href="contact.html">Contact a Travel Specialist</a>
+            <button type="reset">Reset Preferences</button>
+        </div>
+
+        <p class="planner-note">
+            This planner helps you explore your preferences. Selections are not automatically submitted.
+        </p>
+
+    </form>
+
+</section>
+
+
+<footer>
+    <h2>AURELLE TRAVEL</h2>
+    <p>Beyond ordinary. Beyond expectations.</p>
+
+    <a href="about.html">About Us</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="contact.html">Contact Us</a>
+
+    <p>&copy; 2026 Aurelle Travel. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
